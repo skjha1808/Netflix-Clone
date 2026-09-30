@@ -2,58 +2,60 @@
 
 A responsive frontend clone of the Netflix landing page built using HTML and CSS.
 
-This project was created to practice modern frontend development concepts such as responsive layouts, Flexbox, CSS styling, and component structuring while recreating the look and feel of Netflix's user interface.
-
----
+This project was created to practice frontend web development concepts such as semantic HTML, responsive layouts, Flexbox, CSS styling, and responsive web design while recreating the look and feel of Netflix's user interface.
 
 ## 🚀 Features
 
-* Responsive landing page design
-* Modern Netflix-inspired UI
-* Hero section with call-to-action
-* Feature highlights section
-* Frequently Asked Questions (FAQ) section
-* Footer section with navigation links
-* Mobile-friendly layout
-
----
+- Responsive Netflix-inspired landing page
+- Hero section with background image and call-to-action
+- Netflix logo and navigation buttons
+- Feature sections for TV, mobile, devices, and kids profiles
+- Frequently Asked Questions (FAQ) section
+- Responsive footer with navigation links
+- Mobile and tablet responsive design
+- Clean and structured HTML and CSS
 
 ## 🛠️ Technologies Used
 
-* HTML5
-* CSS3
-
----
+- HTML5
+- CSS3
+- Google Fonts
+- Flexbox
+- Responsive Web Design
 
 ## 📂 Project Structure
 
 ```text
 Netflix-Clone/
 │
-├── index.html
-├── style.css
+├── screenshots/
+│   └── home.png
+│
+├── .gitignore
 ├── bg.jpg
-├── logo.svg
-├── tv.png
 ├── favicon.ico
-└── README.md
+├── index.html
+├── logo.svg
+├── README.md
+├── style.css
+└── tv.png
 ```
 
 ---
 
 ## 🎯 Learning Objectives
 
-* Practice HTML page structuring.
-* Improve CSS styling skills.
-* Learn responsive web design principles.
-* Understand layout creation using Flexbox and positioning.
-* Recreate real-world website interfaces.
+- Practice HTML page structuring
+- Improve CSS styling and layout skills
+- Learn responsive web design principles
+- Understand layout creation using Flexbox and positioning
+- Practice creating layouts for different screen sizes
+- Recreate real-world website interfaces
+- Gradually apply JavaScript concepts as they are learned
 
 ---
 
 ## 📸 Screenshots
-
-Add screenshots of your project here:
 
 ### Home Page
 
@@ -69,18 +71,32 @@ Add screenshots of your project here:
 git clone https://github.com/skjha1808/Netflix-Clone.git
 ```
 
-2. Open the project folder.
+2. Open the project folder:
 
-3. Run `index.html` in your browser.
+```bash
+cd Netflix-Clone
+```
+
+3. Open `index.html` in your browser.
+
+You can also use the Live Server extension in VS Code for easier development.
 
 ---
 
 ## 📌 Future Improvements
 
-* Add JavaScript functionality.
-* Implement movie carousels.
-* Integrate Netflix API for dynamic content.
-* Add authentication pages.
+The project will be progressively improved as I learn JavaScript and more advanced web development concepts.
+
+Planned improvements include:
+
+- Add JavaScript-based interactivity
+- Make the FAQ section interactive
+- Add form validation
+- Create dynamic movie/show cards using JavaScript
+- Add search and filtering functionality
+- Use Local Storage for user preferences or watchlist functionality
+- Integrate a movie API for dynamic content
+- Explore authentication and backend functionality in the future
 
 ---
 
